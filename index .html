@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoDrive - Buy Your Dream Car</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+}
+
+/* Header */
+header {
+    background: #111;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #ff3c00;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ff3c00;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #ff3c00;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hero button:hover {
+    background: #e63600;
+}
+
+/* Cars Section */
+.cars {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.cars h2 {
+    margin-bottom: 40px;
+}
+
+.car-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.car-card {
+    background: white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.car-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.car-card h3 {
+    margin: 15px 0 5px;
+}
+
+.car-card p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.car-card button {
+    background: #ff3c00;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    margin-bottom: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* About Section */
+.about {
+    padding: 60px 50px;
+    background: #fff;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+/* Login Section */
+.login {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.login form {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.login input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login button {
+    width: 100%;
+    padding: 12px;
+    background: #ff3c00;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>AutoDrive</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="#about">About</a>
+        <a href="#login">Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Find Your Dream Car Today</h2>
+        <p>Best deals on premium and luxury cars</p>
+        <button>Shop Now</button>
+    </div>
+</section>
+
+<section class="cars" id="cars">
+    <h2>Featured Cars</h2>
+    <div class="car-container">
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d" alt="Car 1">
+            <h3>BMW M4</h3>
+            <p>$72,000</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1549924231-f129b911e442" alt="Car 2">
+            <h3>Audi R8</h3>
+            <p>$142,000</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c" alt="Car 3">
+            <h3>Mercedes C-Class</h3>
+            <p>$48,000</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        AutoDrive is a leading online car marketplace providing the best deals on luxury and premium vehicles.
+        We connect buyers with trusted dealers and ensure a smooth, secure buying experience.
+    </p>
+</section>
+
+<section class="login" id="login">
+    <h2>Login to Your Account</h2>
+    <form>
+        <input type="email" placeholder="Enter Email" required>
+        <input type="password" placeholder="Enter Password" required>
+        <button type="submit">Login</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 AutoDrive | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
